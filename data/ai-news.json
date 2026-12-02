@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T23:21:36.615Z",
+  "lastUpdated": "2026-12-02T07:56:03.534Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -27,6 +27,18 @@
     }
   ],
   "posts": [
+    {
+      "source": "Microsoft",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "summary": "How daa International uses Microsoft Copilot and Microsoft Copilot Studio to speed up airport planning while the experts verify every calculation before advice reaches clients.",
+      "summaryParagraphs": [
+        "How daa International uses Microsoft Copilot and Microsoft Copilot Studio to speed up airport planning while the experts verify every calculation before advice reaches clients.",
+        "DUBLIN­—Before Stephen Byrne started designing airports, he was a structural engineer using non-linear mathematics to design steel suspension bridges.",
+        "Calculating stress is also part of the job when planning airports, which is Byrne’s current line of work."
+      ],
+      "published": "2026-12-01T20:48:14.000Z"
+    },
     {
       "source": "Anthropic",
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -684,18 +696,6 @@
         "The Anthropic Economic Index measures how AI is actually being used in the economy. The Index’s data has been useful to researchers, journalists, and policymakers, but we want it to be just as accessible to anyone curious about how AI fits into their field or day-to-day life. Now you can ask Claude questions like:"
       ],
       "published": "2026-07-22T17:00:00.000Z"
-    },
-    {
-      "source": "Microsoft",
-      "title": "A new approach to AI data puts communities in charge",
-      "url": "https://news.microsoft.com/signal/articles/a-new-approach-to-ai-data-puts-communities-in-charge/",
-      "summary": "A new Microsoft research project helps communities shape how they're represented in AI-generated images and future AI systems.",
-      "summaryParagraphs": [
-        "A new Microsoft research project helps communities shape how they're represented in AI-generated images and future AI systems.",
-        "Jul 22, 2026 &nbsp;&nbsp;-&nbsp;&nbsp; The estimated reading time is 7 min.",
-        "Much of what AI knows about the world comes from data most people never see and from technical processes that determine what’s included or left out."
-      ],
-      "published": "2026-07-22T15:12:02.000Z"
     },
     {
       "source": "Anthropic",
