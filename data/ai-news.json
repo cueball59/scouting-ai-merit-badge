@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T07:56:03.534Z",
+  "lastUpdated": "2026-12-03T12:32:07.630Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -27,6 +27,18 @@
     }
   ],
   "posts": [
+    {
+      "source": "Anthropic",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "summaryParagraphs": [
+        "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle :",
+        "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
+      ],
+      "published": "2026-12-02T00:00:00.000Z"
+    },
     {
       "source": "Microsoft",
       "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
@@ -675,30 +687,6 @@
     },
     {
       "source": "Anthropic",
-      "title": "Jul 22, 2026 Economics A research agenda for the Economic Futures Research Fund",
-      "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
-      "summary": "We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.",
-      "summaryParagraphs": [
-        "We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.",
-        "We’re sharing the research agenda for the Anthropic Economic Futures Research Fund. We’re committing $200 million to the fund to support ambitious external research on interventions to prepare society for the economic impacts of AI.",
-        "With the research the Fund supports, we want to study what programs could make the economy more flexible and resilient, ensure the benefits of AI are shared, and minimize the harm that AI-driven disruption could cause."
-      ],
-      "published": "2026-07-22T17:00:00.000Z"
-    },
-    {
-      "source": "Anthropic",
-      "title": "Jul 22, 2026 Product Ask Claude about the Anthropic Economic Index",
-      "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
-      "summary": "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore the data directly.",
-      "summaryParagraphs": [
-        "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore the data directly.",
-        "People have hard questions about AI and work: which jobs will change, which tasks are being automated, and what it means for their own field. The Anthropic Economic Index exists to help answer them with real data. Today we're launching the Anthropic Economic Index connector for Claude, which lets anyone explore that data directly.",
-        "The Anthropic Economic Index measures how AI is actually being used in the economy. The Index’s data has been useful to researchers, journalists, and policymakers, but we want it to be just as accessible to anyone curious about how AI fits into their field or day-to-day life. Now you can ask Claude questions like:"
-      ],
-      "published": "2026-07-22T17:00:00.000Z"
-    },
-    {
-      "source": "Anthropic",
       "title": "Announcements",
       "url": "https://www.anthropic.com/news/announcements",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
@@ -742,6 +730,18 @@
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
         "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.",
         "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore real data about AI and work."
+      ],
+      "published": ""
+    },
+    {
+      "source": "Anthropic",
+      "title": "Security",
+      "url": "https://www.anthropic.com/news/security",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "summaryParagraphs": [
+        "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+        "Over the past eight months, our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity. In this report, we share case studies from those operations and describe how malicious use of Claude has evolved since our previous threat reports in 2025."
       ],
       "published": ""
     },
