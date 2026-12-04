@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:32:07.630Z",
+  "lastUpdated": "2026-12-04T19:00:20.170Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -28,13 +28,25 @@
   ],
   "posts": [
     {
+      "source": "Microsoft",
+      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "summary": "Ken Archer, philosopher and Microsoft Responsible AI product leader, on why AI extends human intelligence and why responsibility stays with its builders.",
+      "summaryParagraphs": [
+        "Ken Archer, philosopher and Microsoft Responsible AI product leader, on why AI extends human intelligence and why responsibility stays with its builders.",
+        "As both a philosopher and computer scientist, Ken Archer approaches AI from an unusual dual perspective. For him, the two roles are essential in informing and refining each other, especially as AI has become an agent of change.",
+        "For the past two and a half years he’s been group product manager for Microsoft Responsible AI . He leads a team developing tools that help customers and Microsoft engineers build AI systems with a focus on control and governance. At the same time, he’s pursuing a Ph.D. in philosophy, cognitive science and AI at Linköping University in Sweden."
+      ],
+      "published": "2026-12-03T18:08:41.000Z"
+    },
+    {
       "source": "Anthropic",
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle :",
+        "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle :",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
       "published": "2026-12-02T00:00:00.000Z"
@@ -672,18 +684,6 @@
         "This season, managers are going to get another tool at their disposal, and not just the opportunity to choose Manchester City star Erling Haaland, who was the FPL’s top scorer last season. The Fantasy Premier League Companion powered by Copilot is built using Microsoft Foundry . It utilizes Azure OpenAI , Chat GPT 5.4 and official data from the Premier League to offer advice, answer questions and provide suggestio..."
       ],
       "published": "2026-07-27T14:56:09.000Z"
-    },
-    {
-      "source": "Anthropic",
-      "title": "Product Jul 24, 2026 Introducing Claude Opus 5 Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
-      "url": "https://www.anthropic.com/news/claude-opus-5",
-      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
-      "summaryParagraphs": [
-        "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
-        "Claude Opus 5 is available today. It’s a thoughtful and proactive model that comes close to the frontier intelligence of Claude Fable 5 at half the price.",
-        "On coding and knowledge work evaluations like Frontier-Bench and GDPval-AA , Opus 5 is the new state-of-the-art, though it remains behind Mythos 5 on cybersecurity tasks."
-      ],
-      "published": "2026-07-24T17:00:00.000Z"
     },
     {
       "source": "Anthropic",
