@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T19:00:20.170Z",
+  "lastUpdated": "2026-12-05T18:45:18.122Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -27,6 +27,18 @@
     }
   ],
   "posts": [
+    {
+      "source": "Anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "summaryParagraphs": [
+        "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+        "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement ."
+      ],
+      "published": "2026-12-05T00:00:00.000Z"
+    },
     {
       "source": "Microsoft",
       "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
@@ -674,26 +686,14 @@
       "published": "2026-07-27T15:32:00.000Z"
     },
     {
-      "source": "Microsoft",
-      "title": "Fantasy Premier League Companion gives managers a new tool for success",
-      "url": "https://news.microsoft.com/source/emea/features/fantasy-premier-league-companion-gives-managers-a-new-tool-for-success/",
-      "summary": "The new Fantasy Premier League Companion powered by Copilot uses official Premier League data to help FPL managers make informed decisions.",
-      "summaryParagraphs": [
-        "The new Fantasy Premier League Companion powered by Copilot uses official Premier League data to help FPL managers make informed decisions.",
-        "Now that this summer’s thrilling tournament was capped off by a Spain victory, football fans across the globe are gearing up for the start of the Premier League season, which kicks off August 21. That includes the more than 13 million players who participate in Fantasy Premier League (FPL) , the official fantasy contest for the league. In the game, managers have a £100 million budget to pick a squad of 15 players...",
-        "This season, managers are going to get another tool at their disposal, and not just the opportunity to choose Manchester City star Erling Haaland, who was the FPL’s top scorer last season. The Fantasy Premier League Companion powered by Copilot is built using Microsoft Foundry . It utilizes Azure OpenAI , Chat GPT 5.4 and official data from the Premier League to offer advice, answer questions and provide suggestio..."
-      ],
-      "published": "2026-07-27T14:56:09.000Z"
-    },
-    {
       "source": "Anthropic",
       "title": "Announcements",
       "url": "https://www.anthropic.com/news/announcements",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-        "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
+        "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+        "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
       ],
       "published": ""
     },
