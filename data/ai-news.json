@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:45:18.122Z",
+  "lastUpdated": "2026-12-06T18:42:47.034Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -29,7 +29,7 @@
   "posts": [
     {
       "source": "Anthropic",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
@@ -161,7 +161,7 @@
     },
     {
       "source": "Anthropic",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
       "url": "https://www.anthropic.com/news/s1-sec",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
