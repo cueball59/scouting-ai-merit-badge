@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-14T01:51:34.150Z",
+  "lastUpdated": "2026-12-15T07:36:26.719Z",
   "sources": [
     {
       "name": "Microsoft",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "name": "Anthropic",
