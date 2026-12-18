@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T16:29:54.087Z",
+  "lastUpdated": "2026-12-18T16:12:42.248Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -77,7 +77,7 @@
     },
     {
       "source": "Anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "title": "Risk Report Updates",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "summaryParagraphs": [
@@ -704,8 +704,8 @@
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-        "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+        "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+        "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
       ],
       "published": ""
     },
