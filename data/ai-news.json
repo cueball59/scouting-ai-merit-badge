@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:40:18.063Z",
+  "lastUpdated": "2026-12-21T19:47:28.760Z",
   "sources": [
     {
       "name": "Microsoft",
@@ -16,7 +16,7 @@
     {
       "name": "Claude",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -27,6 +27,30 @@
     }
   ],
   "posts": [
+    {
+      "source": "Anthropic",
+      "title": "Updating Claudes Constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summaryParagraphs": [
+        "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning."
+      ],
+      "published": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "source": "Claude",
+      "title": "Updating Claudes Constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summaryParagraphs": [
+        "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning."
+      ],
+      "published": "2026-12-21T00:00:00.000Z"
+    },
     {
       "source": "Anthropic",
       "title": "Expanding our safeguards on AI research",
@@ -101,7 +125,7 @@
     },
     {
       "source": "Anthropic",
-      "title": "Risk Report Updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "summaryParagraphs": [
@@ -663,37 +687,13 @@
     },
     {
       "source": "Anthropic",
-      "title": "Aug 14, 2026 Announcements How Claude’s text watermark works",
-      "url": "https://www.anthropic.com/news/claude-text-watermark",
-      "summary": "Future Claude models will generate text that contains a watermark to comply with the EU AI Act. We answer questions about how it works and whether it affects outputs.",
-      "summaryParagraphs": [
-        "Future Claude models will generate text that contains a watermark to comply with the EU AI Act. We answer questions about how it works and whether it affects outputs.",
-        "Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.",
-        "In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change. To summarize:"
-      ],
-      "published": "2026-08-14T19:16:00.000Z"
-    },
-    {
-      "source": "Microsoft",
-      "title": "How to build an AI agent: A simple guide for anyone",
-      "url": "https://news.microsoft.com/signal/articles/how-to-build-an-ai-agent-guide/",
-      "summary": "Learn how to build an AI agent in Microsoft Copilot, from identifying a problem to testing, refining and sharing your agent.",
-      "summaryParagraphs": [
-        "Learn how to build an AI agent in Microsoft Copilot, from identifying a problem to testing, refining and sharing your agent.",
-        "Imagine an office worker clicking on a phishing link at 2:13 a.m. As the IT team sleeps, an AI agent detects unusual login behavior and disables the compromised account. Then, it checks to see if malware spread to any other devices or accounts, opens a ticket, sends an alert to the security team and drafts an incident summary.",
-        "This is the beauty of AI agents. They can help workers in all kinds of roles do a range of things, like track project deadlines, monitor shared inboxes, create nightly reports and more. What sets them apart from AI chat apps is that while chat apps excel at answering questions, agents can also take action."
-      ],
-      "published": "2026-08-10T15:07:06.000Z"
-    },
-    {
-      "source": "Anthropic",
       "title": "Announcements",
       "url": "https://www.anthropic.com/news/announcements",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
-        "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+        "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+        "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them."
       ],
       "published": ""
     },
@@ -716,8 +716,8 @@
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-        "To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face."
+        "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
       ],
       "published": ""
     },
