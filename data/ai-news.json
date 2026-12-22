@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-21T19:47:28.760Z",
+  "lastUpdated": "2026-12-22T17:31:07.967Z",
   "sources": [
     {
       "name": "Microsoft",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "name": "Anthropic",
@@ -27,6 +27,18 @@
     }
   ],
   "posts": [
+    {
+      "source": "Anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "summaryParagraphs": [
+        "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.",
+        "This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement , or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it cou..."
+      ],
+      "published": "2026-12-21T00:00:00.000Z"
+    },
     {
       "source": "Anthropic",
       "title": "Updating Claudes Constitution",
@@ -662,28 +674,16 @@
       "published": "2026-08-27T17:03:00.000Z"
     },
     {
-      "source": "Claude",
-      "title": "Starting today, 10,000 scientists around the world can get Claude at no cost to start. Verified principal investigators qualify for a Claude Team subscription plan and then add their research team to Standard seats for free, or Premium seats for $15 per month, for up to a year.",
-      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
-      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "source": "Microsoft",
+      "title": "How to build an AI agent: A simple guide for anyone",
+      "url": "https://news.microsoft.com/signal/articles/how-to-build-an-ai-agent-guide/",
+      "summary": "Learn how to build an AI agent in Microsoft Copilot, from identifying a problem to testing, refining and sharing your agent.",
       "summaryParagraphs": [
-        "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "As Claude becomes increasingly capable at scientific research, we are focusing on building products and programs to support the research community. In June, we launched Claude Science , a product that integrates the tools that researchers most commonly use, produces auditable artifacts, and provides flexible access to computing resources. We have also continued to broaden our AI for Science program , which provide...",
-        "Starting today, we are announcing a significant expansion of these efforts. We are opening 10,000 seats for scientists around the world to access Claude subscriptions for free and at discounted rates for one year through our new Claude team plan for scientists . Standard seats will be free and premium seats with 5x usage limits will be available for $15 per month. Over the coming months, we intend to extend this p..."
+        "Learn how to build an AI agent in Microsoft Copilot, from identifying a problem to testing, refining and sharing your agent.",
+        "Imagine an office worker clicking on a phishing link at 2:13 a.m. As the IT team sleeps, an AI agent detects unusual login behavior and disables the compromised account. Then, it checks to see if malware spread to any other devices or accounts, opens a ticket, sends an alert to the security team and drafts an incident summary.",
+        "This is the beauty of AI agents. They can help workers in all kinds of roles do a range of things, like track project deadlines, monitor shared inboxes, create nightly reports and more. What sets them apart from AI chat apps is that while chat apps excel at answering questions, agents can also take action."
       ],
-      "published": "2026-08-27T00:00:00.000Z"
-    },
-    {
-      "source": "Anthropic",
-      "title": "Aug 25, 2026 Announcements Funding better evaluations of AI’s impact on wellbeing",
-      "url": "https://www.anthropic.com/news/wellbeing-research-grants",
-      "summary": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
-      "summaryParagraphs": [
-        "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
-        "We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing. The program will provide direct funding, access to our models, and technical support to grantees building open-source evaluations that help the AI industry measure how our models affect those who use them. Grantees will work fully independently, and will publish their work as open-source projects that any...",
-        "AI systems have become central to how many people work, learn, and solve problems. They’ve also become conversational partners and can be sources of emotional support during difficult times. But as an industry, we are still working towards developing clear standards for how models should behave in these conversations, for example, when a user begins to seek companionship from a model, or uses AI to navigate a ment..."
-      ],
-      "published": "2026-08-25T17:00:00.000Z"
+      "published": "2026-08-10T15:07:06.000Z"
     },
     {
       "source": "Anthropic",
@@ -716,8 +716,8 @@
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
       "summaryParagraphs": [
         "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-        "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+        "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
       ],
       "published": ""
     },
